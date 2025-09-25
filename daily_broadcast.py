@@ -38,9 +38,9 @@ jqmc = ["冬至", "小寒", "大寒", "立春", "雨水", "惊蛰", "春分", "�
         "立冬", "小雪", "大雪"]
 
 # --- 全局變數 ---
-GEMINI_MODEL_NAME = "gemini-1.5-flash-latest"
+GEMINI_MODEL_NAME = "gemini-2.5-flash"
 GEMINI_TEXT_API_URL = f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_MODEL_NAME}:generateContent"
-GEMINI_VISION_MODEL_NAME = "gemini-1.5-flash-latest"
+GEMINI_VISION_MODEL_NAME = "gemini-2.5-flash"
 GEMINI_VISION_API_URL = f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_VISION_MODEL_NAME}:generateContent"
 
 # --- 全局初始化與檢查 ---
