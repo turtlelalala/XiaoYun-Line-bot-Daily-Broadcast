@@ -1,5 +1,7 @@
-# 小雲的晨間預覽
+# 小雲的天氣預覽
 
-這個儲存庫只預覽公開內容。GitHub Actions 在更新或手動執行時產生預覽，不會讀取 LINE 金鑰或傳訊息。舊的廣播排程已整併到[單人推播庫](https://github.com/turtlelalala/XiaoYun-Line-bot-Pusher)，預設關閉。
+只看明天台北信義區的預報摘要。更新程式或手動執行 GitHub Actions 時，使用[主程式固定版本](https://github.com/turtlelalala/XiaoYun-Line-bot/tree/43c0068a1fd41a7b38661e942bda8bd2c825a733)的天氣卡片。日期按台北時間計算。
 
-日期依台北時間，使用[已固定版本的主程式](https://github.com/turtlelalala/XiaoYun-Line-bot/tree/f192ce072064f4e8fd5929341437021eacc2afd5)。每年更新行事曆時，請同步更新 workflow 內的版本。
+首選[中央氣象署鄉鎮預報](https://www.cwa.gov.tw/V8/C/W/Town/Town.html?TID=6300200)。取不到完整資料時顯示 [Open-Meteo](https://open-meteo.com/) 的來源。兩邊都失敗時，工作會明確報錯。
+
+這裡沒有收件名單、LINE 憑證或廣播排程。實際投遞由 Worker 與[早報備援庫](https://github.com/turtlelalala/XiaoYun-Line-bot-Pusher)負責。改版時同步更新 workflow 的主程式版本與上方連結。用 Node 24 將該版本放在 core 目錄後，執行 `node preview.mjs` 可在本機驗證。
