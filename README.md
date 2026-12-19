@@ -1,6 +1,6 @@
 # 小雲的天氣預覽
 
-只看明天台北信義區的預報摘要。更新程式或手動執行 GitHub Actions 時，使用[主程式固定版本](https://github.com/turtlelalala/XiaoYun-Line-bot/tree/eec5adf84e5c9934739604818c69f0fbfcc5c62d)的天氣卡片。日期按台北時間計算。
+只看明天台北信義區的預報摘要。更新程式或手動執行 GitHub Actions 時，使用[主程式固定版本](https://github.com/turtlelalala/XiaoYun-Line-bot/tree/e7b2ce507aad3ae950db9812f752b40918387e4b)的天氣卡片。日期按台北時間計算。
 
 首選[中央氣象署鄉鎮預報](https://www.cwa.gov.tw/V8/C/W/Town/Town.html?TID=6300200)。取不到完整資料時顯示 [Open-Meteo](https://open-meteo.com/) 的來源。兩邊都失敗時，工作會明確報錯。
 

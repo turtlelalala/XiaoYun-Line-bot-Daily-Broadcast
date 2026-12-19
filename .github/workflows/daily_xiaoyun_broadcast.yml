@@ -14,7 +14,7 @@ jobs:
         uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
           repository: turtlelalala/XiaoYun-Line-bot
-          ref: eec5adf84e5c9934739604818c69f0fbfcc5c62d
+          ref: e7b2ce507aad3ae950db9812f752b40918387e4b
           path: core
           persist-credentials: false
           sparse-checkout: src
